@@ -1,0 +1,10 @@
+# Local secrets and private exports
+.env
+.env.*
+!.env.example
+credentials.json
+credentials/
+*.secret
+workflow.private.json
+node_modules/
+.DS_Store
