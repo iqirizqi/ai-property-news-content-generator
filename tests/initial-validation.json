@@ -1,0 +1,189 @@
+[
+  {
+    "execution_date": "2026-12-06T07:20:22.886Z",
+    "status": "requires_revision",
+    "validation_summary": {
+      "expected_posts": 3,
+      "generated_posts": 3,
+      "validated_posts": 3,
+      "passed_posts": 1,
+      "posts_requiring_revision": 2,
+      "posts_requiring_editorial_review": 3
+    },
+    "warnings": [],
+    "posts": [
+      {
+        "article_rank": 1,
+        "news_title": "Rumah Terjangkau hingga Rp900 Juta masih Punya Pasar - Media Indonesia",
+        "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVzV6a0tWdmZtTGJkdkFpMnlmSlAzTVdYejVJZGJVUnFXckkxQU1aZFNWTlA4ZS1TN0NvalVIeEFuSTMydHdhcHR4QVp0YTcyUFJpdFRjNGhCSTU4MUU5b19iVWtpa2EzQW4tMnRoWE9CQ0xCVU9PMmc0aEtvWTdTSlZPT1FGekZLUUVMMEROX0tjMzUwWUo2bkJR?oc=5",
+        "publication_date": "2026-12-05T14:53:00.000Z",
+        "target_audience": "First-time homebuyers and young couples looking for their first property.",
+        "content_angle": "Providing hope and validation for home-seekers looking for options in the Rp900 million price range.",
+        "instagram_format": "Carousel",
+        "hook": "Nabung buat DP tapi ngerasa harga rumah makin 'jauh'? Tenang, kamu nggak sendirian kok! 🏠✨",
+        "caption": "Nabung buat DP tapi ngerasa harga rumah makin 'jauh'? Tenang, kamu nggak sendirian kok! 🏠✨\n\nKabar baik buat kamu para pemburu rumah pertama! Menurut laporan Media Indonesia, pasar rumah di harga hingga Rp900 juta ternyata masih sangat diminati dan punya peluang besar. Ini jadi bukti kalau impian punya hunian sendiri di range harga terjangkau itu masih sangat mungkin diwujudkan, meski kondisi ekonomi lagi menantang.\n\nKuncinya adalah tetap konsisten mengatur keuangan dan rajin cari referensi area yang sedang berkembang. Biasanya, rumah dengan range harga ini bisa kamu temukan di area penyangga kota besar yang akses transportasinya makin mumpuni. Jadi, jangan patah semangat duluan ya! Yuk, mulai cek pilihan hunian yang sesuai budget kamu sekarang di Rumah123. Mana nih area incaran kamu? Tulis di kolom komentar ya! 👇",
+        "cta": "Cek pilihan hunian yang sesuai budget kamu sekarang di Rumah123!",
+        "hashtags": [
+          "#Rumah123",
+          "#RumahTerjangkau",
+          "#CariRumah",
+          "#TipsProperti",
+          "#HunianIdaman"
+        ],
+        "visual_concept": "Slide 1: Headline 'Rumah 900 Juta Masih Ada Pasarnya!' with a friendly photo of a young couple. Slide 2: Screenshot/Snippet of the news article. Slide 3: Tips for finding affordable homes (location, budgeting). Slide 4: CTA with Rumah123 branding.",
+        "editorial_review": {
+          "news_claims_used": [
+            "Pasar rumah terjangkau hingga Rp900 juta masih memiliki pasar menurut Media Indonesia."
+          ],
+          "general_educational_points": [
+            "Searching in peripheral areas with good transport access helps find affordable options.",
+            "Consistent financial planning is key for first-time buyers."
+          ],
+          "information_requiring_verification": [
+            "Specific locations where these Rp900 million homes are concentrated."
+          ],
+          "requires_source_verification": true,
+          "human_review_required": true,
+          "factual_verification_status": "not_verified"
+        },
+        "publication_status": "requires_revision",
+        "validation": {
+          "word_count": 124,
+          "emoji_count": 3,
+          "hashtag_count": 5,
+          "checks": {
+            "source_metadata": true,
+            "required_fields": true,
+            "word_count": true,
+            "emoji_count": false,
+            "hashtags": true,
+            "brand_hashtag": true,
+            "separate_hashtags": true,
+            "hook_integration": true,
+            "instagram_format": true
+          },
+          "issues": [
+            "Emoji count 3: expected 4-7"
+          ],
+          "technical_status": "requires_revision",
+          "factual_status": "pending_editorial_review"
+        },
+        "complete_instagram_post": "Nabung buat DP tapi ngerasa harga rumah makin 'jauh'? Tenang, kamu nggak sendirian kok! 🏠✨\n\nKabar baik buat kamu para pemburu rumah pertama! Menurut laporan Media Indonesia, pasar rumah di harga hingga Rp900 juta ternyata masih sangat diminati dan punya peluang besar. Ini jadi bukti kalau impian punya hunian sendiri di range harga terjangkau itu masih sangat mungkin diwujudkan, meski kondisi ekonomi lagi menantang.\n\nKuncinya adalah tetap konsisten mengatur keuangan dan rajin cari referensi area yang sedang berkembang. Biasanya, rumah dengan range harga ini bisa kamu temukan di area penyangga kota besar yang akses transportasinya makin mumpuni. Jadi, jangan patah semangat duluan ya! Yuk, mulai cek pilihan hunian yang sesuai budget kamu sekarang di Rumah123. Mana nih area incaran kamu? Tulis di kolom komentar ya! 👇\n\n#Rumah123 #RumahTerjangkau #CariRumah #TipsProperti #HunianIdaman"
+      },
+      {
+        "article_rank": 2,
+        "news_title": "27 Properti di Indonesia Sudah Masuk Blockchain, Nilainya Tembus Rp130,86 Miliar! - Blockchain Media Indonesia",
+        "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb2huUkp5cHRHR2FPMFc5MXhZN3c0Y3dlTkNkU3lHbnhwNFNHNk9DaDQ2VUNOWHk0alhhLVc5azJrNVdvdW84aWtwenVpNkhwMEZHZVJDRnU1QlVmZzltTzBMQjA4WmN5OElrajV2S3cyRFRkbW11RlpadEx5VGc5VFliNTVORTBVbnY2MEs5NHIzSmlJZzJINklYS2E5QTlJOWZoN1Q0Y3d0dw?oc=5",
+        "publication_date": "2026-12-05T02:30:46.000Z",
+        "target_audience": "Tech-savvy millennials and Gen Z interested in investment innovation.",
+        "content_angle": "Introducing property tokenization as a modern investment trend while maintaining a balanced educational perspective.",
+        "instagram_format": "Single Image Post",
+        "hook": "Investasi properti tapi modalnya nggak harus ratusan juta? Masa sih bisa? 🤔💻",
+        "caption": "Investasi properti tapi modalnya nggak harus ratusan juta? Masa sih bisa? 🤔💻\n\nDunia properti makin canggih, nih! Melansir Blockchain Media Indonesia, saat ini sudah ada 27 properti di Indonesia yang masuk ke ekosistem blockchain dengan nilai total mencapai Rp130,86 miliar. Ini adalah bagian dari tren 'tokenisasi properti' yang memungkinkan kepemilikan aset dibagi menjadi bagian-bagian kecil.\n\nArtinya, kamu bisa punya 'andil' di sebuah properti secara digital lewat teknologi blockchain. Meskipun ini inovasi yang menarik banget buat dicoba, jangan lupa untuk tetap riset mendalam soal regulasi dan risikonya ya. Properti tetap jadi aset yang solid, tapi cara kita memilikinya sekarang mulai beragam. Tertarik buat cari tahu lebih dalam soal teknologi ini atau lebih milih cara konvensional? Share pendapat kamu di bawah! 🚀✨",
+        "cta": "Tertarik buat cari tahu lebih dalam atau lebih milih cara konvensional? Share pendapat kamu!",
+        "hashtags": [
+          "#Rumah123",
+          "#InvestasiProperti",
+          "#BlockchainIndonesia",
+          "#TokenisasiProperti",
+          "#PropertiDigital"
+        ],
+        "visual_concept": "High-tech aesthetic graphic showing a physical house building being transformed into digital blocks/tokens. Clear typography stating 'Properti x Blockchain: Rp130,86 Miliar!'.",
+        "editorial_review": {
+          "news_claims_used": [
+            "27 properti di Indonesia sudah masuk blockchain dengan nilai Rp130,86 miliar sesuai laporan Blockchain Media Indonesia."
+          ],
+          "general_educational_points": [
+            "Property tokenization allows for fractional ownership.",
+            "Due diligence regarding regulation and risk is essential in new tech investments."
+          ],
+          "information_requiring_verification": [
+            "The specific names or types of the 27 properties mentioned."
+          ],
+          "requires_source_verification": true,
+          "human_review_required": true,
+          "factual_verification_status": "not_verified"
+        },
+        "publication_status": "pending_review",
+        "validation": {
+          "word_count": 118,
+          "emoji_count": 4,
+          "hashtag_count": 5,
+          "checks": {
+            "source_metadata": true,
+            "required_fields": true,
+            "word_count": true,
+            "emoji_count": true,
+            "hashtags": true,
+            "brand_hashtag": true,
+            "separate_hashtags": true,
+            "hook_integration": true,
+            "instagram_format": true
+          },
+          "issues": [],
+          "technical_status": "passed",
+          "factual_status": "pending_editorial_review"
+        },
+        "complete_instagram_post": "Investasi properti tapi modalnya nggak harus ratusan juta? Masa sih bisa? 🤔💻\n\nDunia properti makin canggih, nih! Melansir Blockchain Media Indonesia, saat ini sudah ada 27 properti di Indonesia yang masuk ke ekosistem blockchain dengan nilai total mencapai Rp130,86 miliar. Ini adalah bagian dari tren 'tokenisasi properti' yang memungkinkan kepemilikan aset dibagi menjadi bagian-bagian kecil.\n\nArtinya, kamu bisa punya 'andil' di sebuah properti secara digital lewat teknologi blockchain. Meskipun ini inovasi yang menarik banget buat dicoba, jangan lupa untuk tetap riset mendalam soal regulasi dan risikonya ya. Properti tetap jadi aset yang solid, tapi cara kita memilikinya sekarang mulai beragam. Tertarik buat cari tahu lebih dalam soal teknologi ini atau lebih milih cara konvensional? Share pendapat kamu di bawah! 🚀✨\n\n#Rumah123 #InvestasiProperti #BlockchainIndonesia #TokenisasiProperti #PropertiDigital"
+      },
+      {
+        "article_rank": 3,
+        "news_title": "Co-Living Jadi Peluang Baru Pasar Kondominium - Media Indonesia",
+        "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeGk0TTVsaEY4ZHdaNF9zMkVLc3JTS1h0TS1Ua3VoYUNpNDhNa0JuQ3gzT0RTQWdFVE9sUHc5ZTRvQUlXUkkwZFQtd21LQ1RURHVoNW5TcVU1bDVfV3pIUG9VTU03d0g2SlhHRnFXclRnYklDZzBlMXZDdjFPb1M0dXk3RTZhb0N1emd6SmpteGg?oc=5",
+        "publication_date": "2026-12-04T13:57:00.000Z",
+        "target_audience": "Urban young professionals and digital nomads living in major cities.",
+        "content_angle": "Highlighting co-living as a lifestyle solution for urbanites looking for community and convenience.",
+        "instagram_format": "Reel",
+        "hook": "Bukan cuma sekadar tempat tinggal, tapi gaya hidup baru buat kamu yang aktif! 🏢🤝",
+        "caption": "Bukan cuma sekadar tempat tinggal, tapi gaya hidup baru buat kamu yang aktif! 🏢🤝\n\nLagi ramai dibicarakan, nih! Media Indonesia melaporkan kalau konsep co-living sekarang jadi peluang baru yang cerah di pasar kondominium. Buat kamu para young professionals, co-living bukan cuma soal sewa kamar, tapi soal komunitas dan kemudahan fasilitas yang bisa dipakai bareng-bareng.\n\nKenapa sih mulai banyak yang melirik co-living? Selain bisa lebih hemat karena berbagi biaya operasional, kamu juga bisa dapet networking dan lingkungan yang suportif di tengah hiruk-pikuk kota. Cocok banget buat yang nggak mau ribet urus rumah sendirian tapi pengen tetep punya tempat yang estetik dan fungsional. Kamu tipe yang lebih suka tinggal sendiri atau ramai-ramai bareng komunitas kaya gini? Yuk cari info hunian paling update cuma di Rumah123! 🧡",
+        "cta": "Cari info hunian paling update cuma di Rumah123!",
+        "hashtags": [
+          "#Rumah123",
+          "#CoLivingIndonesia",
+          "#ApartemenJakarta",
+          "#GayaHidupUrban",
+          "#InfoProperti"
+        ],
+        "visual_concept": "Fast-paced Reel showing the 'vibe' of co-living: shared kitchen, aesthetic lounge, a group of people working together, and a private bedroom. Text overlay: 'Why Co-Living is Trending!'.",
+        "editorial_review": {
+          "news_claims_used": [
+            "Co-living menjadi peluang baru bagi pasar kondominium berdasarkan berita Media Indonesia."
+          ],
+          "general_educational_points": [
+            "Co-living offers community and shared operational costs.",
+            "It is a popular choice for urban professionals seeking convenience."
+          ],
+          "information_requiring_verification": [
+            "Which specific cities or condo projects are leading this co-living trend."
+          ],
+          "requires_source_verification": true,
+          "human_review_required": true,
+          "factual_verification_status": "not_verified"
+        },
+        "publication_status": "requires_revision",
+        "validation": {
+          "word_count": 122,
+          "emoji_count": 3,
+          "hashtag_count": 5,
+          "checks": {
+            "source_metadata": true,
+            "required_fields": true,
+            "word_count": true,
+            "emoji_count": false,
+            "hashtags": true,
+            "brand_hashtag": true,
+            "separate_hashtags": true,
+            "hook_integration": true,
+            "instagram_format": true
+          },
+          "issues": [
+            "Emoji count 3: expected 4-7"
+          ],
+          "technical_status": "requires_revision",
+          "factual_status": "pending_editorial_review"
+        },
+        "complete_instagram_post": "Bukan cuma sekadar tempat tinggal, tapi gaya hidup baru buat kamu yang aktif! 🏢🤝\n\nLagi ramai dibicarakan, nih! Media Indonesia melaporkan kalau konsep co-living sekarang jadi peluang baru yang cerah di pasar kondominium. Buat kamu para young professionals, co-living bukan cuma soal sewa kamar, tapi soal komunitas dan kemudahan fasilitas yang bisa dipakai bareng-bareng.\n\nKenapa sih mulai banyak yang melirik co-living? Selain bisa lebih hemat karena berbagi biaya operasional, kamu juga bisa dapet networking dan lingkungan yang suportif di tengah hiruk-pikuk kota. Cocok banget buat yang nggak mau ribet urus rumah sendirian tapi pengen tetep punya tempat yang estetik dan fungsional. Kamu tipe yang lebih suka tinggal sendiri atau ramai-ramai bareng komunitas kaya gini? Yuk cari info hunian paling update cuma di Rumah123! 🧡\n\n#Rumah123 #CoLivingIndonesia #ApartemenJakarta #GayaHidupUrban #InfoProperti"
+      }
+    ]
+  }
+]
